@@ -18,3 +18,7 @@ __pycache__/
 
 # Node
 node_modules/
+
+# 遊戲腳本：第三方程式本體（Windows Only，非自行開發，依 SOURCE.md 重新下載）
+遊戲腳本/星塔旅人/MaaStellaSora/
+遊戲腳本/星之救援者/OCRTriggerClicker/installer/
